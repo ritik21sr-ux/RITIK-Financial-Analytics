@@ -1,27 +1,33 @@
-# 08 — Finance Operations Automation Agent
+# Finance Operations Exception Reviewer
 
 **Target roles:** Financial Analyst, FP&A Analyst, R2R Analyst, Finance Operations Analyst, Finance Automation Analyst.
 
+This is a compact advisory prototype that demonstrates conservative bank-to-GL matching, duplicate-payment screening and human-review classification. It is a separate, smaller implementation from the Month-End Close Automation Agent.
+
 ## Run from the repository root
+
 ```bash
-python projects/08-finance-ops-agent/generate_demo_data.py
-python projects/08-finance-ops-agent/finance_ops_agent.py
-python projects/08-finance-ops-agent/test_finance_ops_agent.py
+python projects/11-finance-ops-exception-reviewer/generate_demo_data.py
+python projects/11-finance-ops-exception-reviewer/finance_ops_agent.py
+python projects/11-finance-ops-exception-reviewer/test_finance_ops_agent.py
 ```
-The generator writes synthetic bank, GL and AP payment CSVs under `data/`. Results are written under `outputs/`.
+
+The generator creates synthetic bank, GL and AP payment files under `data/`; outputs are written under `outputs/`.
 
 ## Workflow
-1. Load synthetic bank statement, general ledger and supplier payment records.
-2. Normalize references; match only unique one-to-one pairs with the exact signed amount.
-3. Keep missing references, ambiguous duplicates and amount variances in an exception queue.
-4. Detect possible duplicate supplier payments using vendor + invoice + amount.
-5. Apply deterministic rules and optionally request a structured LLM second opinion.
-6. Write match, exception, review and summary files plus an HTML review table.
 
-## Safety boundary
-- Human review is mandatory; ambiguous or unmatched transactions are never auto-cleared.
-- No journal posting, payment release, bank connection, tax filing, email sending or ERP write-back.
-- Optional LLM text is advisory and not evidence; deterministic rules remain the baseline.
-- Never commit API keys or real client data.
+1. Normalize payment and ledger references.
+2. Match only unique one-to-one reference + exact signed amount pairs.
+3. Keep missing references, amount differences and ambiguous duplicates open.
+4. Detect possible AP duplicates using vendor + invoice + amount.
+5. Classify exceptions with deterministic rules; an optional LLM second opinion is advisory only.
+6. Write exception, match, duplicate-payment and review outputs.
 
-**Data notice:** the company and all transaction records are fictional synthetic examples.
+## SQL controls
+
+- `finance_ops_controls.sql` contains AP duplicate and duplicate bank-key checks.
+- `reconciliation_exceptions.sql` returns exceptions from **both** bank and ledger sides. It does not silently discard ledger-only records. The SQLite unit test covers a unique match, bank-only and ledger-only rows, duplicate keys, blank references and amount differences.
+
+## Safety and data notice
+
+All companies and transaction rows are synthetic. Ambiguous or unmatched items require human review. This code does not connect to a bank or ERP, approve payments, post journals, file taxes, send emails or write back to accounting systems. Optional LLM output is not evidence and cannot clear exceptions.
