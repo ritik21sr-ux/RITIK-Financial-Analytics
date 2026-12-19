@@ -39,7 +39,7 @@ The cash-flow case links AR collection assumptions, AP schedules, operating cost
 ## Data, reproducibility, and next steps
 
 - Every project includes its own inputs, scripts or queries, and run notes where applicable.
-- All results are generated from fictional data. They must not be interpreted as company performance or benchmarks.
+- Projects 1-8 use fictional data and must not be read as company performance or benchmarks. Project 9 uses a real company's published figures.
 - Power BI report files remain **Coming soon** until a `.pbix` is built and reviewed.
 - Model assumptions are simplified for learning and portfolio demonstration; each project documents what is excluded.
 
