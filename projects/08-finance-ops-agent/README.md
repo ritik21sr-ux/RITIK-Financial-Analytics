@@ -6,7 +6,7 @@
 ```bash
 python projects/08-finance-ops-agent/generate_demo_data.py
 python projects/08-finance-ops-agent/finance_ops_agent.py
-python -m unittest projects/08-finance-ops-agent/test_finance_ops_agent.py -v
+python projects/08-finance-ops-agent/test_finance_ops_agent.py
 ```
 The generator writes synthetic bank, GL and AP payment CSVs under `data/`. Results are written under `outputs/`.
 
