@@ -1,0 +1,20 @@
+-- Finance Analytics & Automation portfolio measures.
+-- Import generated CSVs as FactFPAMonthly, FactExceptionReview,
+-- FactReconciliationSummary, FactWeeklyCash and FactWorkingCapitalSummary.
+Actual Revenue = SUM ( FactFPAMonthly[actual_revenue_inr] )
+Budget Revenue = SUM ( FactFPAMonthly[budget_revenue_inr] )
+Revenue Variance = [Actual Revenue] - [Budget Revenue]
+Revenue Variance % = DIVIDE ( [Revenue Variance], [Budget Revenue] )
+Actual Contribution = SUM ( FactFPAMonthly[actual_contribution_inr] )
+Budget Contribution = SUM ( FactFPAMonthly[budget_contribution_inr] )
+Contribution Variance = [Actual Contribution] - [Budget Contribution]
+Open Exceptions = CALCULATE ( COUNTROWS ( FactExceptionReview ), FactExceptionReview[control_status] = "OPEN_FOR_HUMAN_REVIEW" )
+High Priority Exceptions = CALCULATE ( COUNTROWS ( FactExceptionReview ), FactExceptionReview[priority] = "HIGH" )
+Matched Pairs = SUM ( FactReconciliationSummary[matched_pairs] )
+Possible Duplicate Payments = SUM ( FactReconciliationSummary[possible_duplicate_payments] )
+Minimum Projected Cash = MIN ( FactWeeklyCash[closing_cash_inr] )
+Weeks Below Cash Floor = CALCULATE ( COUNTROWS ( FactWeeklyCash ), FactWeeklyCash[below_floor_flag] = "YES" )
+DSO Days = MAX ( FactWorkingCapitalSummary[dso_days] )
+DPO Days = MAX ( FactWorkingCapitalSummary[dpo_days] )
+DIO Days = MAX ( FactWorkingCapitalSummary[dio_days] )
+Cash Conversion Cycle Days = [DSO Days] + [DIO Days] - [DPO Days]
