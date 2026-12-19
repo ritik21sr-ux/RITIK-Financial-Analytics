@@ -2,16 +2,13 @@
 
 **Target roles:** FP&A Analyst, Financial Analyst, Business Finance Analyst, Revenue Analyst.
 
-**Business question:** How do orders, average order value, gross margin and operating costs explain monthly performance against budget?
+## Run from the repository root
+```bash
+python projects/09-driver-based-fpa-forecast/generate_demo_data.py
+python projects/09-driver-based-fpa-forecast/fpa_model.py
+```
+The generator creates 24 monthly periods across three fictional regions under `data/fpa/`. The model writes monthly variance output, a sequential three-month driver forecast and a summary under `outputs/fpa/`.
 
-## Scope
+Revenue = orders × average order value. Gross profit = revenue × gross margin. Contribution = gross profit − operating expenses. The illustrative forecast assumes orders +2.5% per month, AOV +1.0%, flat gross margin and opex +2.0%.
 
-- 24 monthly periods × three fictional regions (North, West and South).
-- Driver-based revenue = orders × average order value.
-- Gross profit = revenue × gross-margin assumption.
-- Operating expenses = payroll + marketing + rent + other opex.
-- Contribution and revenue variance analysis.
-- Python-generated monthly output, SQL analysis and DAX measures.
-- Excel workbook with actual-vs-budget and three-month scenario forecast.
-
-**Data:** entirely synthetic. Budget and forecast drivers are illustrative, not an approved company plan.
+All inputs and outputs are synthetic; this is not an approved company plan.
