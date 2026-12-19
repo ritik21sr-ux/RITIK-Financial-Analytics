@@ -1,0 +1,7 @@
+step,tool,args,why,observation
+1,bank_reconciliation,{},Cash must reconcile before any other close step.,"83 matched, 11 exceptions: {'cheque_not_presented': 4, 'amount_mismatch': 2, 'deposit_in_transit': 2, 'bank_charge_or_interest': 2, 'unidentified_bank_credit': 1}"
+2,duplicate_payments,{},Duplicate vendor payments are cash leakage and are checked every close.,"2 duplicate payments, recoverable 108,654.11"
+3,variance_analysis,{},Management needs the budget vs actual view for the month.,"2026-10: 2 material lines: ['Sales', 'Marketing']"
+4,line_trend,{'line': 'Sales'},'Sales' is material this month; check whether it is a one-off or a trend.,"Sales: variance % by month [0.3, -1.5, -12.0]"
+5,line_trend,{'line': 'Marketing'},'Marketing' is material this month; check whether it is a one-off or a trend.,"Marketing: variance % by month [-1.4, 1.4, 27.0]"
+6,(decision),{},Unidentified bank items found.,Flag for owner follow-up in the report.

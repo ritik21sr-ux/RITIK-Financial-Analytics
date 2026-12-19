@@ -1,0 +1,25 @@
+month,type,line,budget,actual
+2026-08,Revenue,Sales,9000000,9028052
+2026-08,COGS,Direct materials,5400000,5188922
+2026-08,Opex,Salaries,1300000,1257942
+2026-08,Opex,Marketing,380000,374831
+2026-08,Opex,Cloud and software,220000,215062
+2026-08,Opex,Travel,110000,109678
+2026-08,Opex,Utilities,90000,90764
+2026-08,Opex,Professional fees,150000,146049
+2026-09,Revenue,Sales,9090000,8951431
+2026-09,COGS,Direct materials,5454000,5483506
+2026-09,Opex,Salaries,1313000,1335251
+2026-09,Opex,Marketing,383800,389362
+2026-09,Opex,Cloud and software,222200,223252
+2026-09,Opex,Travel,111100,107616
+2026-09,Opex,Utilities,90900,89234
+2026-09,Opex,Professional fees,151500,150525
+2026-10,Revenue,Sales,9180000,8078400
+2026-10,COGS,Direct materials,5508000,5611220
+2026-10,Opex,Salaries,1326000,1377820
+2026-10,Opex,Marketing,387600,492252
+2026-10,Opex,Cloud and software,224400,264792
+2026-10,Opex,Travel,112200,113617
+2026-10,Opex,Utilities,91800,90634
+2026-10,Opex,Professional fees,153000,151132

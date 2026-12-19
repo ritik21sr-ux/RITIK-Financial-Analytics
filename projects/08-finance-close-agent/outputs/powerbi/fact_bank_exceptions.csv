@@ -1,0 +1,12 @@
+side,ref,description,amount,category,action
+both,PAY0032,Anand Facility Mgmt invoice payment,-900.0,amount_mismatch,Correct the cash book entry
+both,PAY0008,Ganga Logistics invoice payment,-900.0,amount_mismatch,Correct the cash book entry
+book_only,CHQ0003,"Cheque issued, not presented",-32400.0,cheque_not_presented,"Timing item: carry forward, no journal"
+book_only,CHQ0001,"Cheque issued, not presented",-45200.0,cheque_not_presented,"Timing item: carry forward, no journal"
+book_only,CHQ0004,"Cheque issued, not presented",-76000.0,cheque_not_presented,"Timing item: carry forward, no journal"
+book_only,CHQ0002,"Cheque issued, not presented",-118750.0,cheque_not_presented,"Timing item: carry forward, no journal"
+book_only,DIT0001,Deposit in transit,210000.0,deposit_in_transit,"Timing item: carry forward, no journal"
+book_only,DIT0002,Deposit in transit,96500.0,deposit_in_transit,"Timing item: carry forward, no journal"
+bank_only,UPI-7781,UPI credit unidentified,23600.0,unidentified_bank_credit,Investigate and allocate
+bank_only,BNK-CHG,Bank charges incl GST,-1180.0,bank_charge_or_interest,Post journal in books
+bank_only,BNK-INT,Interest credited,850.0,bank_charge_or_interest,Post journal in books

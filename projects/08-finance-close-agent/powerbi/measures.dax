@@ -1,0 +1,33 @@
+// Model: fact_budget_actual (month, type, line, budget, actual, variance, variance_pct, favourable)
+//        fact_bank_exceptions (side, ref, description, amount, category, action)
+//        agent_trace (step, tool, args, why, observation)
+
+Budget = SUM ( fact_budget_actual[budget] )
+Actual = SUM ( fact_budget_actual[actual] )
+Variance = [Actual] - [Budget]
+Variance % = DIVIDE ( [Variance], [Budget] )
+
+// Cost over budget or revenue under budget is unfavourable
+Unfavourable Variance =
+CALCULATE (
+    [Variance],
+    FILTER (
+        fact_budget_actual,
+        ( fact_budget_actual[type] = "Revenue" && fact_budget_actual[variance] < 0 )
+            || ( fact_budget_actual[type] <> "Revenue" && fact_budget_actual[variance] > 0 )
+    )
+)
+
+Material Lines =
+COUNTROWS (
+    FILTER (
+        VALUES ( fact_budget_actual[line] ),
+        ABS ( [Variance %] ) >= 0.10 && ABS ( [Variance] ) >= 50000
+    )
+)
+
+Bank Exceptions = COUNTROWS ( fact_bank_exceptions )
+Unidentified Bank Items =
+CALCULATE ( COUNTROWS ( fact_bank_exceptions ), LEFT ( fact_bank_exceptions[category], 12 ) = "unidentified" )
+Exception Value = SUMX ( fact_bank_exceptions, ABS ( fact_bank_exceptions[amount] ) )
+Agent Steps = COUNTROWS ( agent_trace )

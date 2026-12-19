@@ -1,0 +1,18 @@
+// Model: fact_financials (fiscal_year, revenue_inr_crore, net_profit_inr_crore, basic_eps_inr,
+//        market_cap_inr_crore, revenue_usd_million, net_profit_usd_million, market_cap_usd_million, ...)
+Revenue INR = SUM ( fact_financials[revenue_inr_crore] )
+Revenue USD = SUM ( fact_financials[revenue_usd_million] )
+Net Profit = SUM ( fact_financials[net_profit_inr_crore] )
+Net Margin % = DIVIDE ( [Net Profit], [Revenue INR] )
+Implied INR per USD = DIVIDE ( [Revenue INR] * 10, [Revenue USD] )
+Market Cap to Profit = DIVIDE ( SUM ( fact_financials[market_cap_inr_crore] ), [Net Profit] )
+
+Revenue Growth INR % =
+VAR cur = MAX ( fact_financials[fiscal_year] )
+VAR prev = "FY" & ( VALUE ( RIGHT ( cur, 4 ) ) - 1 )
+RETURN DIVIDE ( [Revenue INR], CALCULATE ( [Revenue INR], fact_financials[fiscal_year] = prev ) ) - 1
+
+Revenue CAGR INR % =
+VAR first = CALCULATE ( [Revenue INR], fact_financials[fiscal_year] = "FY2022" )
+VAR last = CALCULATE ( [Revenue INR], fact_financials[fiscal_year] = "FY2026" )
+RETURN POWER ( DIVIDE ( last, first ), 1 / 4 ) - 1

@@ -2,7 +2,7 @@
 
 An evolving portfolio of self-directed examples in FP&A, financial analytics, Excel modelling, SQL, Python, reporting, and accounting and finance automation.
 
-> All datasets and results are synthetic demonstrations. They are not client work, employment deliverables, or evidence of production deployment. Project pages describe the work and its limits; they do not claim verified professional proficiency.
+> Projects 1-8 use synthetic data; project 9 uses Infosys's published results. They are not client work, employment deliverables, or evidence of production deployment. Project pages describe the work and its limits; they do not claim verified professional proficiency.
 
 ## Projects
 
@@ -15,6 +15,8 @@ An evolving portfolio of self-directed examples in FP&A, financial analytics, Ex
 | 5 | [Accounts payable controls review](projects/05-ap-controls-review/README.md) | Python, SQL, Power BI DAX | Duplicate and exception review, generated outputs, measures, and report guide |
 | 6 | [Capital budgeting and project appraisal](projects/06-capital-budgeting-appraisal/README.md) | Excel, Python | Five-year DCF workbook with NPV, IRR, scenario comparison, and sensitivity grid |
 | 7 | [Customer profitability and pricing analytics](projects/07-customer-profitability-pricing/README.md) | Excel, Python, SQL, Power BI DAX | Order-line contribution model, customer and product review, queries, and measures |
+| 8 | [Month-end close automation agent](projects/08-finance-close-agent/README.md) | Python, SQL, Excel, Power BI DAX | Agent that runs bank reconciliation, duplicate-payment and variance checks, explains each tool call, and writes an Excel pack and commentary. SQL cross-check and 7 tests |
+| 9 | [Infosys five-year analysis (public data)](projects/09-infosys-five-year-analysis/README.md) | Excel, SQL, Python, Power BI DAX | FY2022-FY2026 growth, margins, rupee effect and valuation, from the company's own annual report |
 
 ## Selected workbook preview
 

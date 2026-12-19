@@ -1,0 +1,9 @@
+month,type,line,budget,actual,variance,variance_pct,favourable,material
+2026-10,Revenue,Sales,9180000,8078400,-1101600,-12.0,False,True
+2026-10,COGS,Direct materials,5508000,5611220,103220,1.9,False,False
+2026-10,Opex,Salaries,1326000,1377820,51820,3.9,False,False
+2026-10,Opex,Marketing,387600,492252,104652,27.0,False,True
+2026-10,Opex,Cloud and software,224400,264792,40392,18.0,False,False
+2026-10,Opex,Travel,112200,113617,1417,1.3,False,False
+2026-10,Opex,Utilities,91800,90634,-1166,-1.3,True,False
+2026-10,Opex,Professional fees,153000,151132,-1868,-1.2,True,False

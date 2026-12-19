@@ -1,0 +1,25 @@
+month,type,line,budget,actual,variance,variance_pct,favourable
+2026-08,Revenue,Sales,9000000,9028052,28052,0.3,True
+2026-08,COGS,Direct materials,5400000,5188922,-211078,-3.9,True
+2026-08,Opex,Salaries,1300000,1257942,-42058,-3.2,True
+2026-08,Opex,Marketing,380000,374831,-5169,-1.4,True
+2026-08,Opex,Cloud and software,220000,215062,-4938,-2.2,True
+2026-08,Opex,Travel,110000,109678,-322,-0.3,True
+2026-08,Opex,Utilities,90000,90764,764,0.8,False
+2026-08,Opex,Professional fees,150000,146049,-3951,-2.6,True
+2026-09,Revenue,Sales,9090000,8951431,-138569,-1.5,False
+2026-09,COGS,Direct materials,5454000,5483506,29506,0.5,False
+2026-09,Opex,Salaries,1313000,1335251,22251,1.7,False
+2026-09,Opex,Marketing,383800,389362,5562,1.4,False
+2026-09,Opex,Cloud and software,222200,223252,1052,0.5,False
+2026-09,Opex,Travel,111100,107616,-3484,-3.1,True
+2026-09,Opex,Utilities,90900,89234,-1666,-1.8,True
+2026-09,Opex,Professional fees,151500,150525,-975,-0.6,True
+2026-10,Revenue,Sales,9180000,8078400,-1101600,-12.0,False
+2026-10,COGS,Direct materials,5508000,5611220,103220,1.9,False
+2026-10,Opex,Salaries,1326000,1377820,51820,3.9,False
+2026-10,Opex,Marketing,387600,492252,104652,27.0,False
+2026-10,Opex,Cloud and software,224400,264792,40392,18.0,False
+2026-10,Opex,Travel,112200,113617,1417,1.3,False
+2026-10,Opex,Utilities,91800,90634,-1166,-1.3,True
+2026-10,Opex,Professional fees,153000,151132,-1868,-1.2,True

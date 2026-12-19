@@ -1,0 +1,89 @@
+date,ref,description,amount
+2026-10-01,RCT0007,Customer receipt 7,156981.31
+2026-10-03,PAY0046,Metro Utilities invoice payment,-85578.95
+2026-10-04,PAY0001,Ganga Logistics invoice payment,-56561.64
+2026-10-04,PAY0024,Orbit Print invoice payment,-30776.25
+2026-10-04,PAY0032,Anand Facility Mgmt invoice payment,-37577.16
+2026-10-04,PAY0036,Delta Cloud Services invoice payment,-122281.96
+2026-10-04,PAY0044,Ganga Logistics invoice payment,-67180.89
+2026-10-05,RCT0009,Customer receipt 9,257794.16
+2026-10-05,RCT0022,Customer receipt 22,113209.52
+2026-10-05,RCT0023,Customer receipt 23,60201.3
+2026-10-06,PAY0030,Orbit Print invoice payment,-155024.7
+2026-10-06,RCT0014,Customer receipt 14,64763.4
+2026-10-07,PAY0052,Howrah Steel invoice payment,-106379.03
+2026-10-08,RCT0004,Customer receipt 4,26839.69
+2026-10-09,RCT0017,Customer receipt 17,245540.71
+2026-10-09,RCT0019,Customer receipt 19,121046.53
+2026-10-10,PAY0005,Orbit Print invoice payment,-132147.73
+2026-10-10,PAY0016,Eastern Packaging invoice payment,-124405.6
+2026-10-10,PAY0019,Ganga Logistics invoice payment,-137143.57
+2026-10-10,PAY0042,Anand Facility Mgmt invoice payment,-85170.69
+2026-10-10,RCT0018,Customer receipt 18,374431.72
+2026-10-11,PAY0022,Orbit Print invoice payment,-91318.58
+2026-10-11,PAY0047,Ganga Logistics invoice payment,-76421.34
+2026-10-11,PAY0059,Howrah Steel invoice payment,-36454.22
+2026-10-11,RCT0024,Customer receipt 24,317408.79
+2026-10-12,PAY0007,Delta Cloud Services invoice payment,-39954.15
+2026-10-12,PAY0009,Delta Cloud Services invoice payment,-21629.08
+2026-10-12,PAY0028,Ganga Logistics invoice payment,-77563.65
+2026-10-12,RCT0008,Customer receipt 8,235750.95
+2026-10-13,PAY0038,Orbit Print invoice payment,-109016.36
+2026-10-13,PAY0050,Sunrise Stationers invoice payment,-77740.22
+2026-10-13,RCT0025,Customer receipt 25,143523.9
+2026-10-14,PAY0008,Ganga Logistics invoice payment,-130380.66
+2026-10-14,PAY0012,Orbit Print invoice payment,-21784.0
+2026-10-14,PAY0023,Delta Cloud Services invoice payment,-38784.76
+2026-10-14,RCT0021,Customer receipt 21,387037.28
+2026-10-15,PAY0004,Ganga Logistics invoice payment,-44469.98
+2026-10-15,PAY0010,Delta Cloud Services invoice payment,-29415.03
+2026-10-15,PAY0013,Orbit Print invoice payment,-84966.53
+2026-10-15,PAY0033,Ganga Logistics invoice payment,-147305.07
+2026-10-15,PAY0048,Howrah Steel invoice payment,-94885.97
+2026-10-15,PAY0058,Ganga Logistics invoice payment,-89017.66
+2026-10-15,RCT0020,Customer receipt 20,349935.07
+2026-10-16,PAY0041,Howrah Steel invoice payment,-109620.34
+2026-10-16,PAY0060,Anand Facility Mgmt invoice payment,-83635.57
+2026-10-16,RCT0001,Customer receipt 1,91360.86
+2026-10-16,RCT0002,Customer receipt 2,70039.61
+2026-10-16,RCT0005,Customer receipt 5,267129.7
+2026-10-17,PAY0025,Sunrise Stationers invoice payment,-62710.25
+2026-10-17,PAY0034,Ganga Logistics invoice payment,-96257.28
+2026-10-17,PAY0043,Anand Facility Mgmt invoice payment,-130649.98
+2026-10-18,PAY0015,Eastern Packaging invoice payment,-85968.31
+2026-10-18,RCT0006,Customer receipt 6,318742.69
+2026-10-18,RCT0010,Customer receipt 10,306717.34
+2026-10-19,PAY0014,Anand Facility Mgmt invoice payment,-47313.8
+2026-10-19,PAY0017,Ganga Logistics invoice payment,-142797.35
+2026-10-19,PAY0027,Eastern Packaging invoice payment,-108912.43
+2026-10-19,PAY0040,Delta Cloud Services invoice payment,-27944.87
+2026-10-19,UPI-7781,UPI credit unidentified,23600.0
+2026-10-20,PAY0003,Orbit Print invoice payment,-136045.06
+2026-10-20,PAY0021,Anand Facility Mgmt invoice payment,-46152.99
+2026-10-20,RCT0011,Customer receipt 11,135512.55
+2026-10-21,PAY0018,Howrah Steel invoice payment,-73270.25
+2026-10-21,PAY0049,Anand Facility Mgmt invoice payment,-86981.29
+2026-10-21,PAY0056,Howrah Steel invoice payment,-88550.36
+2026-10-22,PAY0002,Anand Facility Mgmt invoice payment,-102465.58
+2026-10-22,PAY0031,Orbit Print invoice payment,-48502.85
+2026-10-22,PAY0053,Eastern Packaging invoice payment,-90804.5
+2026-10-22,RCT0012,Customer receipt 12,233400.31
+2026-10-22,RCT0016,Customer receipt 16,261282.45
+2026-10-23,PAY0051,Anand Facility Mgmt invoice payment,-18565.29
+2026-10-23,PAY0055,Eastern Packaging invoice payment,-111152.46
+2026-10-23,PAY0057,Anand Facility Mgmt invoice payment,-136344.96
+2026-10-24,PAY0026,Orbit Print invoice payment,-81806.51
+2026-10-24,PAY0029,Delta Cloud Services invoice payment,-116910.8
+2026-10-25,PAY0020,Orbit Print invoice payment,-77433.04
+2026-10-25,PAY0037,Howrah Steel invoice payment,-104582.09
+2026-10-25,PAY0039,Sunrise Stationers invoice payment,-150502.06
+2026-10-25,RCT0015,Customer receipt 15,158595.02
+2026-10-27,PAY0045,Metro Utilities invoice payment,-60746.71
+2026-10-27,RCT0003,Customer receipt 3,60462.27
+2026-10-27,RCT0013,Customer receipt 13,123892.27
+2026-10-28,PAY0035,Ganga Logistics invoice payment,-38216.34
+2026-10-29,PAY0006,Orbit Print invoice payment,-143426.48
+2026-10-29,PAY0011,Metro Utilities invoice payment,-116051.07
+2026-10-29,PAY0054,Sunrise Stationers invoice payment,-122715.87
+2026-10-31,BNK-CHG,Bank charges incl GST,-1180.0
+2026-10-31,BNK-INT,Interest credited,850.0
