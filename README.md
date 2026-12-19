@@ -1,53 +1,47 @@
 # RITIK Financial Analytics & FP&A Portfolio
 
-An evolving portfolio of self-directed examples in FP&A, financial analytics, Excel modelling, SQL, Python, reporting, and accounting and finance automation.
+Practical portfolio in FP&A, financial analysis, reporting, working capital, reconciliation controls and finance automation.
 
-> Projects 1-8 use synthetic data; project 9 uses Infosys's published results. They are not client work, employment deliverables, or evidence of production deployment. Project pages describe the work and its limits; they do not claim verified professional proficiency.
+> All independent portfolio datasets and outputs are synthetic or public-data analyses, not client or employer deliverables. The Finance Operations Agent is an advisory prototype and does not post journals, approve or release payments, connect to banks or write back to an ERP.
 
-## Projects
+## New portfolio: Finance Automation + Analytics
 
-| # | Project | Main tools | What is included |
-|---:|---|---|---|
-| 1 | [Department FP&A review and forecast](projects/01-fpna-department-review/README.md) | Excel, SQL, Power BI DAX, VBA source | Budget vs actual workbook, illustrative FY2026 forecast, variance queries, DAX starter, and macro source |
-| 2 | [Month-end bank reconciliation helper](projects/02-month-end-reconciliation/README.md) | Python | Runnable matching example, synthetic inputs, matched rows, exceptions, and summary |
-| 3 | [13-week cash flow forecast](projects/03-thirteen-week-cash-forecast/README.md) | Excel, Python | Scenario-based liquidity workbook, weekly cash bridge, and cash-floor watchlist |
-| 4 | [SaaS revenue and retention analytics](projects/04-saas-revenue-retention/README.md) | Python, SQL, Power BI DAX | Customer-month MRR movements, NRR and cohort summaries, measures, and report guide |
-| 5 | [Accounts payable controls review](projects/05-ap-controls-review/README.md) | Python, SQL, Power BI DAX | Duplicate and exception review, generated outputs, measures, and report guide |
-| 6 | [Capital budgeting and project appraisal](projects/06-capital-budgeting-appraisal/README.md) | Excel, Python | Five-year DCF workbook with NPV, IRR, scenario comparison, and sensitivity grid |
-| 7 | [Customer profitability and pricing analytics](projects/07-customer-profitability-pricing/README.md) | Excel, Python, SQL, Power BI DAX | Order-line contribution model, customer and product review, queries, and measures |
-| 8 | [Month-end close automation agent](projects/08-finance-close-agent/README.md) | Python, SQL, Excel, Power BI DAX | Agent that runs bank reconciliation, duplicate-payment and variance checks, explains each tool call, and writes an Excel pack and commentary. SQL cross-check and 7 tests |
-| 9 | [Infosys five-year analysis (public data)](projects/09-infosys-five-year-analysis/README.md) | Excel, SQL, Python, Power BI DAX | FY2022-FY2026 growth, margins, rupee effect and valuation, from the company's own annual report |
+**[Open the three-project portfolio guide](FINANCE_AUTOMATION_PORTFOLIO.md)**
 
-## Selected workbook preview
+| Project | Business question | Tools | Code / guide |
+|---|---|---|---|
+| 08 — Finance Operations Automation Agent | Which bank/GL and AP exceptions need human review? | Python, SQL, optional LLM API, Excel, Power BI | [Project guide](projects/08-finance-ops-agent/README.md) · [Agent source](projects/08-finance-ops-agent/finance_ops_agent.py) · [SQL controls](projects/08-finance-ops-agent/finance_ops_controls.sql) |
+| 09 — Driver-Based FP&A Forecast | What explains monthly actual-vs-budget performance and the next-quarter outlook? | Excel, SQL, Python, Power BI DAX | [Project guide](projects/09-driver-based-fpa-forecast/README.md) · [Python model](projects/09-driver-based-fpa-forecast/fpa_model.py) · [SQL](projects/09-driver-based-fpa-forecast/fpa_analysis.sql) |
+| 10 — Working Capital Control Tower | Where is cash tied up in AR, AP and inventory? | Excel, SQL, Python, Power BI DAX | [Project guide](projects/10-working-capital-control-tower/README.md) · [Python model](projects/10-working-capital-control-tower/working_capital.py) · [SQL](projects/10-working-capital-control-tower/working_capital_analysis.sql) |
 
-The cash-flow case links AR collection assumptions, AP schedules, operating costs, and weekly cash headroom. The project page includes Base and Downside sample results.
+### Power BI
+- [Model relationships, import steps and three report-page design](powerbi/README.md)
+- [DAX measures](powerbi/measures.dax)
 
-![13-week cash forecast dashboard](projects/03-thirteen-week-cash-forecast/images/cash_forecast_dashboard.png)
+**Power BI delivery status:** CSV-ready outputs, DAX and model instructions are available in the local project bundle. A native `.pbix` has not been created or visually validated in Power BI Desktop.
 
-## Portfolio coverage
+## Existing finance projects
 
-| Area | Demonstrations in this repository | Status and limits |
-|---|---|---|
-| Excel | FP&A review, cash forecasting, capital budgeting, and customer profitability workbooks | Synthetic, formula-driven examples |
-| Power BI | DAX measures and build guides for FP&A, SaaS, AP, and customer profitability | Native `.pbix` reports are **Coming soon** |
-| SQL | Variance, recurring revenue, AP review, and contribution analysis | SQLite-compatible examples |
-| Python | Reconciliation, liquidity forecasting, DCF scenarios, cohort analytics, and profitability review | Reproducible synthetic-data demos |
-| Financial modelling | Budget forecast, 13-week cash model, and five-year investment appraisal | Illustrative scenarios, not management or investment advice |
-| Accounting and finance automation | Bank reconciliation and AP exception review | No ERP integration, journal posting, payment blocking, or approval automation |
-| Excel automation | Optional VBA refresh and export module source | Starter module only; not embedded or executed in Excel |
+| Project | Core coverage |
+|---|---|
+| [India QSR Financial Benchmark](https://github.com/ritik21sr-ux/india-qsr-financial-benchmark) | Listed-company profitability, ratios, scenario model, Excel, SQL, Python, Power BI model guide |
+| [Amazon Segment Profitability](https://github.com/ritik21sr-ux/amazon-segment-profitability) | Segment margins, capex, cash flow, forecast estimate |
+| [Zomato vs Swiggy Unit Economics](https://github.com/ritik21sr-ux/food-delivery-unit-economics) | Unit economics, EBITDA, cash flow and break-even scenarios |
+| [Month-End Close and GST Reconciliation](https://github.com/ritik21sr-ux/month-end-close-gst-recon) | Bank rec, GSTR-2B, AR/AP ageing, duplicate payment controls and QuickBooks journal import |
+| [Retail Finance Analytics](https://github.com/ritik21sr-ux/retail-finance-analytics-portfolio) | Monthly P&L, channel profitability, cohorts and reporting model |
 
-## Data, reproducibility, and next steps
+## How to run the new bundle
 
-- Every project includes its own inputs, scripts or queries, and run notes where applicable.
-- Projects 1-8 use fictional data and must not be read as company performance or benchmarks. Project 9 uses a real company's published figures.
-- Power BI report files remain **Coming soon** until a `.pbix` is built and reviewed.
-- Model assumptions are simplified for learning and portfolio demonstration; each project documents what is excluded.
+The complete project bundle includes synthetic input CSVs, Python source, SQL, DAX, tests, outputs and an Excel workbook. In the downloaded bundle:
 
-## Finance casebook — 10 additional runnable demonstrations
+```bash
+python -m unittest discover -s tests -v
+python run_all.py
+```
 
-[Browse the full casebook and source code](finance-casebook/README.md). Includes FP&A variance bridges, 13-week liquidity stress, bank reconciliation, receivables ageing, inventory valuation, SaaS retention, capex NPV, forecast backtesting, journal controls and a linked one-year three-statement model.
+The optional LLM reviewer requires a user-managed `OPENAI_API_KEY`; without it the deterministic rules run locally. Never commit API keys or real client data.
 
-- **Validation:** 18 local tests passed; assumptions and limitations documented.
-- **Run:** `cd finance-casebook`, then `python run_all.py` and `python -m unittest discover -s tests -v`.
-- **Visual presentation:** open `finance-casebook/outputs/portfolio.html` locally after downloading/cloning the repository. GitHub displays HTML source, not a hosted dashboard.
-- **Data:** synthetic personal case studies, not employer achievements. Some subjects overlap the original projects with different examples.
+## About
+**Ritik Srivastava** — MBA Finance | Financial Analyst | FP&A | Power BI | Excel Automation
+
+[Portfolio website](https://ritik21sr-ux.github.io/) · [GitHub profile](https://github.com/ritik21sr-ux) · [LinkedIn](https://www.linkedin.com/in/ritik-srivastava-1b79903a4)
