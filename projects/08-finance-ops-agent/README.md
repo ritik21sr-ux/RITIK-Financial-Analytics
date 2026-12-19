@@ -2,22 +2,26 @@
 
 **Target roles:** Financial Analyst, FP&A Analyst, R2R Analyst, Finance Operations Analyst, Finance Automation Analyst.
 
-**Business question:** Which bank-to-ledger and accounts-payable exceptions need attention, and what evidence should a finance reviewer inspect?
+## Run from the repository root
+```bash
+python projects/08-finance-ops-agent/generate_demo_data.py
+python projects/08-finance-ops-agent/finance_ops_agent.py
+python -m unittest projects/08-finance-ops-agent/test_finance_ops_agent.py -v
+```
+The generator writes synthetic bank, GL and AP payment CSVs under `data/`. Results are written under `outputs/`.
 
 ## Workflow
+1. Load synthetic bank statement, general ledger and supplier payment records.
+2. Normalize references; match only unique one-to-one pairs with the exact signed amount.
+3. Keep missing references, ambiguous duplicates and amount variances in an exception queue.
+4. Detect possible duplicate supplier payments using vendor + invoice + amount.
+5. Apply deterministic rules and optionally request a structured LLM second opinion.
+6. Write match, exception, review and summary files plus an HTML review table.
 
-1. Load bank statement, general ledger and supplier payment records.
-2. Normalize references and use conservative one-to-one matching only when reference and signed amount are unique on both sides.
-3. Route missing references, ambiguous duplicates and amount variances into an exception queue.
-4. Detect potential duplicate AP payments from vendor + invoice + amount.
-5. Apply deterministic rules to classify risk and suggest next steps.
-6. Optionally ask an OpenAI-compatible LLM for a second-opinion narrative. The model cannot clear, approve, post or pay anything.
+## Safety boundary
+- Human review is mandatory; ambiguous or unmatched transactions are never auto-cleared.
+- No journal posting, payment release, bank connection, tax filing, email sending or ERP write-back.
+- Optional LLM text is advisory and not evidence; deterministic rules remain the baseline.
+- Never commit API keys or real client data.
 
-## Controls
-
-- No fuzzy auto-clear.
-- No journal posting, payment release, bank/ERP integration or tax filing.
-- AI text is not evidence; human reviewers must inspect source documents.
-- All data in this project is synthetic and the sample company is fictional.
-
-See the root [Finance Analytics & Automation Portfolio](../../FINANCE_AUTOMATION_PORTFOLIO.md) for the full project bundle and other case studies.
+**Data notice:** the company and all transaction records are fictional synthetic examples.
