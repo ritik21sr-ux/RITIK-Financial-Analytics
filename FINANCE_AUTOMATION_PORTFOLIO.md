@@ -1,33 +1,27 @@
 # Finance Analytics & Automation Portfolio — Ritik Srivastava
 
-Three new independent case studies for FP&A, Financial Analyst, Business Finance and Finance Automation roles.
+A set of practical, independent case studies for Financial Analyst, FP&A, Business Finance and Finance Operations roles.
 
-> Northstar Retail Pvt Ltd is fictional. All records, amounts, budgets, invoices and results are synthetic portfolio data. These are independent demonstrations, not client/employer work or production deployments.
+> Northstar Retail Pvt Ltd is fictional. All company records, transaction amounts, budgets, invoices and generated outputs are synthetic portfolio data. They are not client or employer work or production deployments. Public-company analyses are independently prepared from cited public information.
 
 | Project | Business question | Tools |
 |---|---|---|
-| [08 — Finance Operations Automation Agent](projects/08-finance-ops-agent/README.md) | Which bank/GL and AP exceptions need human review? | Python, SQL, optional LLM API, Excel, Power BI |
-| [09 — Driver-Based FP&A Forecast](projects/09-driver-based-fpa-forecast/README.md) | How do orders, average order value, margin and operating costs explain performance vs budget? | Python, SQL, Excel, Power BI DAX |
-| [10 — Working Capital Control Tower](projects/10-working-capital-control-tower/README.md) | How much cash is tied up in AR, AP and inventory, and does the 13-week plan stay above the cash floor? | Python, SQL, Excel, Power BI DAX |
+| [Month-End Close Automation Agent](projects/08-month-end-close-automation-agent/README.md) | Can an agent run repeatable close checks, decide which variance needs a drill-down, and leave an auditable trace? | Python, pandas, Excel, SQL, Power BI-ready data, optional experimental Anthropic tool use |
+| [Driver-Based FP&A Forecast](projects/09-driver-based-fpa-forecast/README.md) | How do orders, AOV, gross margin and opex explain actual-vs-budget and the next-quarter outlook? | Excel, SQL, Python, DAX |
+| [Working Capital Control Tower](projects/10-working-capital-control-tower/README.md) | Where is cash tied up in AR/AP/inventory, and what does the 13-week cash view show? | Excel, SQL, Python, DAX |
+| [Finance Operations Exception Reviewer](projects/11-finance-ops-exception-reviewer/README.md) | Which bank/GL exceptions and possible duplicate payments require human review? | Python, SQL, optional LLM API, Excel, Power BI |
+| [Infosys FY2022–FY2026 Analysis](projects/12-infosys-five-year-analysis/README.md) | How do currency, growth, margins and valuation compare over five fiscal years? | Excel, SQL, Python, Power BI DAX |
 
-## Local project bundle
+## Control design
 
-The complete runnable source/data/test bundle and the Excel model are shared with the candidate as downloadable artifacts in the related ChatGPT conversation. The repository pages document the method and limitations.
+- The close agent matches bank and cash-book rows only under its documented reference/amount and date rules; it keeps unexplained items open.
+- The Finance Operations Exception Reviewer uses unique normalized reference plus exact signed amount and sends ambiguity to human review.
+- Duplicate supplier-payment patterns are indicators for investigation, not a final finding of fraud or a confirmed recovery.
+- Forecast outputs depend on explicit assumptions and are not approved operating plans.
+- Optional LLM summaries are advisory and do not make accounting decisions or perform postings/payments.
 
-## Finance Operations Agent controls
+## Reproducibility and limitations
 
-- Matches only unique normalized reference + exact signed amount pairs.
-- Ambiguous duplicates, missing references and amount differences remain open.
-- Flags possible duplicate AP payments using vendor + invoice + amount.
-- Deterministic rules remain the control baseline.
-- Optional LLM output is advisory only; no payments, journal posting, approvals, email sending, bank connections or ERP write-back.
+Project-specific commands and dependencies are in each project README. Synthetic data generators are included where applicable. The native Power BI `.pbix` files are not included; DAX, CSV exports and report-building guides are provided instead.
 
-## Reproducibility
-
-Run the local project bundle with Python 3.10+:
-```bash
-python -m unittest discover -s tests -v
-python run_all.py
-```
-
-The full local bundle contains synthetic CSV inputs, Python source, SQL, DAX, Power BI model instructions, tests, an Excel control workbook and sample output reports. A native Power BI `.pbix` is not included; it must be built and visually validated in Power BI Desktop.
+Use the portfolio interview order: **business question → data grain/source → control or calculation → result → decision implication → limitations**. Explicitly disclose synthetic data on every demonstration.

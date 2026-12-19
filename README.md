@@ -1,47 +1,57 @@
 # RITIK Financial Analytics & FP&A Portfolio
 
-Practical portfolio in FP&A, financial analysis, reporting, working capital, reconciliation controls and finance automation.
+Practical case studies in FP&A, financial analysis, management reporting, month-end close, working capital and finance automation.
 
-> All independent portfolio datasets and outputs are synthetic or public-data analyses, not client or employer deliverables. The Finance Operations Agent is an advisory prototype and does not post journals, approve or release payments, connect to banks or write back to an ERP.
+> **Data and integrity notice:** Independent portfolio work only. Company case studies use public information; fictional-company transaction records and management outputs use synthetic data. No sample output is a client or employer deliverable. Automation examples are advisory prototypes, not production finance systems.
 
-## New portfolio: Finance Automation + Analytics
+## Featured finance and automation case studies
 
-**[Open the three-project portfolio guide](FINANCE_AUTOMATION_PORTFOLIO.md)**
-
-| Project | Business question | Tools | Code / guide |
+| Project | Business question | Tools | Project |
 |---|---|---|---|
-| 08 — Finance Operations Automation Agent | Which bank/GL and AP exceptions need human review? | Python, SQL, optional LLM API, Excel, Power BI | [Project guide](projects/08-finance-ops-agent/README.md) · [Agent source](projects/08-finance-ops-agent/finance_ops_agent.py) · [SQL controls](projects/08-finance-ops-agent/finance_ops_controls.sql) |
-| 09 — Driver-Based FP&A Forecast | What explains monthly actual-vs-budget performance and the next-quarter outlook? | Excel, SQL, Python, Power BI DAX | [Project guide](projects/09-driver-based-fpa-forecast/README.md) · [Python model](projects/09-driver-based-fpa-forecast/fpa_model.py) · [SQL](projects/09-driver-based-fpa-forecast/fpa_analysis.sql) |
-| 10 — Working Capital Control Tower | Where is cash tied up in AR, AP and inventory? | Excel, SQL, Python, Power BI DAX | [Project guide](projects/10-working-capital-control-tower/README.md) · [Python model](projects/10-working-capital-control-tower/working_capital.py) · [SQL](projects/10-working-capital-control-tower/working_capital_analysis.sql) |
+| Month-End Close Automation Agent | Can a repeatable close workflow reconcile bank activity, identify duplicate payments and explain material budget variances? | Python, pandas, Excel, SQL, Power BI-ready CSV/DAX, experimental LLM tool use | [Open project](projects/08-month-end-close-automation-agent/README.md) |
+| Driver-Based FP&A Forecast | How do order volume, average order value, gross margin and operating costs explain performance and the next-quarter outlook? | Excel, SQL, Python, Power BI DAX | [Open project](projects/09-driver-based-fpa-forecast/README.md) |
+| Working Capital Control Tower | How much cash is tied up in AR, AP and inventory, and does the 13-week cash plan stay above its floor? | Excel, SQL, Python, Power BI DAX | [Open project](projects/10-working-capital-control-tower/README.md) |
+| Finance Operations Exception Reviewer | Which bank/GL records and supplier payments need human review? | Python, SQL, optional LLM API, Excel, Power BI | [Open project](projects/11-finance-ops-exception-reviewer/README.md) |
+| Infosys Five-Year Analysis | How did rupee and dollar revenue growth, margins and valuation move across FY2022–FY2026? | Excel, SQL, Python, DAX | [Open project](projects/12-infosys-five-year-analysis/README.md) |
 
-### Power BI
-- [Model relationships, import steps and three report-page design](powerbi/README.md)
-- [DAX measures](powerbi/measures.dax)
+## Other finance case studies
 
-**Power BI delivery status:** CSV-ready outputs, DAX and model instructions are available in the local project bundle. A native `.pbix` has not been created or visually validated in Power BI Desktop.
+- [India QSR Financial Benchmark](https://github.com/ritik21sr-ux/india-qsr-financial-benchmark) — public financial analysis of Indian listed QSR operators.
+- [Amazon Segment Profitability](https://github.com/ritik21sr-ux/amazon-segment-profitability) — segment margins, capex intensity and cash flow.
+- [Zomato vs Swiggy Unit Economics](https://github.com/ritik21sr-ux/food-delivery-unit-economics) — unit economics and scenario-based breakeven analysis.
+- [Month-End Close and GST Reconciliation](https://github.com/ritik21sr-ux/month-end-close-gst-recon) — synthetic close, bank and GST reconciliations, ageing and QuickBooks journal-import layout.
+- [Retail Finance Analytics](https://github.com/ritik21sr-ux/retail-finance-analytics-portfolio) — monthly P&L, channel profitability, cohorts and reporting model.
 
-## Existing finance projects
+## Power BI delivery
 
-| Project | Core coverage |
-|---|---|
-| [India QSR Financial Benchmark](https://github.com/ritik21sr-ux/india-qsr-financial-benchmark) | Listed-company profitability, ratios, scenario model, Excel, SQL, Python, Power BI model guide |
-| [Amazon Segment Profitability](https://github.com/ritik21sr-ux/amazon-segment-profitability) | Segment margins, capex, cash flow, forecast estimate |
-| [Zomato vs Swiggy Unit Economics](https://github.com/ritik21sr-ux/food-delivery-unit-economics) | Unit economics, EBITDA, cash flow and break-even scenarios |
-| [Month-End Close and GST Reconciliation](https://github.com/ritik21sr-ux/month-end-close-gst-recon) | Bank rec, GSTR-2B, AR/AP ageing, duplicate payment controls and QuickBooks journal import |
-| [Retail Finance Analytics](https://github.com/ritik21sr-ux/retail-finance-analytics-portfolio) | Monthly P&L, channel profitability, cohorts and reporting model |
+- [Portfolio model guide](powerbi/README.md)
+- [DAX measure library](powerbi/measures.dax)
 
-## How to run the new bundle
+CSV-ready outputs, DAX and model instructions are available. A native `.pbix` file has not been created or visually validated in Power BI Desktop, so these projects are described as Power BI-ready rather than completed PBIX dashboards.
 
-The complete project bundle includes synthetic input CSVs, Python source, SQL, DAX, tests, outputs and an Excel workbook. In the downloaded bundle:
+## Run the featured projects
+
+Each project has its own data generator and run instructions. Python-based close-agent tests:
 
 ```bash
-python -m unittest discover -s tests -v
-python run_all.py
+python -m pip install pandas openpyxl
+python projects/08-month-end-close-automation-agent/scripts/generate_data.py
+python projects/08-month-end-close-automation-agent/run_agent.py
+python -m unittest discover -s projects/08-month-end-close-automation-agent/tests -v
 ```
 
-The optional LLM reviewer requires a user-managed `OPENAI_API_KEY`; without it the deterministic rules run locally. Never commit API keys or real client data.
+Finance Operations Exception Reviewer:
+
+```bash
+python projects/11-finance-ops-exception-reviewer/generate_demo_data.py
+python projects/11-finance-ops-exception-reviewer/finance_ops_agent.py
+python projects/11-finance-ops-exception-reviewer/test_finance_ops_agent.py
+```
+
+The optional LLM mode needs a key managed by the user. Never commit API keys or real client data. LLM output is advisory only and cannot approve, clear, post or release transactions.
 
 ## About
+
 **Ritik Srivastava** — MBA Finance | Financial Analyst | FP&A | Power BI | Excel Automation
 
 [Portfolio website](https://ritik21sr-ux.github.io/) · [GitHub profile](https://github.com/ritik21sr-ux) · [LinkedIn](https://www.linkedin.com/in/ritik-srivastava-1b79903a4)
