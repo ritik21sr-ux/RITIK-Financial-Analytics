@@ -2,7 +2,7 @@
 
 **Business question:** Balance, approval and weekend exception checks.
 
-Synthetic, AI-assisted personal case study for Ritik Srivastava. No employer/client impact claimed.
+Synthetic personal case study for Ritik Srivastava. No employer/client impact claimed.
 
 ## Run and inspect
 From repository root: `python run_all.py`, then `python -m unittest discover -s tests -v`.

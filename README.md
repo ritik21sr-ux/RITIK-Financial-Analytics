@@ -48,4 +48,4 @@ The cash-flow case links AR collection assumptions, AP schedules, operating cost
 - **Validation:** 18 local tests passed; assumptions and limitations documented.
 - **Run:** `cd finance-casebook`, then `python run_all.py` and `python -m unittest discover -s tests -v`.
 - **Visual presentation:** open `finance-casebook/outputs/portfolio.html` locally after downloading/cloning the repository. GitHub displays HTML source, not a hosted dashboard.
-- **Data:** synthetic, AI-assisted personal case studies, not employer achievements. Some subjects overlap the original projects with different examples.
+- **Data:** synthetic personal case studies, not employer achievements. Some subjects overlap the original projects with different examples.

@@ -1,6 +1,6 @@
 # Finance Analytics & Controls | Ritik Srivastava
 
-Ten reproducible portfolio case studies for Financial Analyst, FP&A and finance automation interviews. **All data is synthetic. This is AI-assisted personal project work, not client or employer performance.**
+Ten reproducible portfolio case studies for Financial Analyst, FP&A and finance automation interviews. **All data is synthetic. This is personal project work, not client or employer performance.**
 
 ## Quick start
 Python 3.11+; standard library only. No credentials, API keys or paid tools.
